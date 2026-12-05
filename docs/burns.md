@@ -5,10 +5,23 @@ Burns go to the Solana incinerator:
 (tokens sent there are out of circulation forever; total supply on paper
 stays 2,000,000,000).
 
-## Total (2026-12-05 ~06:50 -03:00)
+## Total (2026-12-05 09:48 -03:00)
 
 - **Burned: 1,388,249,776.48 BDAY = 69.41% of total supply**
 - Circulating after burns: ~611,750,223 BDAY
+- No new burn since ~06:50 — total unchanged at the 09:48 check.
+
+## Latest check — 09:48, 2026-12-05 (-03:00)
+
+- Price: US$ 0.00000001965 (was US$ 0.00000001416 at 08:45, +38.8%)
+- Market cap: US$ 39 (was US$ 28, +39.3%)
+- Liquidity: US$ 6.48 (was US$ 5.50, +17.8%)
+- Volume 24h: US$ 42.55; transactions in the last hour: 2 buys / 1 sell
+- PumpSwap pool: 150,019,146.74 BDAY + 0.06299 SOL
+- Creator balance: 196,259,708.998141 BDAY = 9.81% (unchanged)
+- Holders: 60 (unchanged)
+- RugCheck: score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 (burned)
+- Notable: the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, grew from 45,478,003.53 BDAY (2.27%) to 68,394,405.61 BDAY (3.42%) — bought ~22.9M BDAY.
 
 ## Timeline
 
