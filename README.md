@@ -53,3 +53,10 @@ Every day is Burn Day.
 ## Airdrop
 
 100 wallets from the Pump.fun leaderboard (top traders by 1-day PnL), **1,000,000 BDAY each** — 5% of supply. No snapshots, no airdrop for holders. The creator's X account has all the details.
+
+
+## Proof of humanity
+
+The creator is **World ID verified** — his profile photo matches his World ID, verified in the World App on 2026-12-05. See [docs/worldid.md](docs/worldid.md) and the verification screenshot: [assets/worldid-verificacao.jpg](assets/worldid-verificacao.jpg).
+
+![World ID verification](assets/worldid-verificacao.jpg)
