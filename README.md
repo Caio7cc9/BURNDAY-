@@ -9,24 +9,24 @@
 
 > Not financial advice. This is a burn.
 
-## Market snapshot — 16:48, 2026-12-05 (-03:00)
+## Market snapshot — 19:48, 2026-12-05 (-03:00)
 
 | Field | Value |
 |---|---|
-| Price | US$ 0.00000002193 (was US$ 0.00000002845 at 15:48, -22.9%) |
-| Market cap | US$ 44 (was US$ 57, -22.8%) |
-| Liquidity | US$ 6.81 (was US$ 7.79) |
-| Volume 24h | US$ 45; volume h1 US$ 1.63 |
-| Transactions, last hour | 2 buys / 2 sells (last hour); 55 buys / 42 sells (h24) |
-| PumpSwap pool | 147,307,809.87 BDAY + 0.06423 SOL (at the 16:48 check) |
-| Holders | 54 (was 53, +1) |
+| Price | US$ 0.00000002779 (was US$ 0.00000002193 at 16:48, +26.7%) |
+| Market cap | US$ 56 (was US$ 44, +27.3%) |
+| Liquidity | US$ 7.74 (was US$ 6.81) |
+| Volume 24h | US$ 45.58 |
+| Transactions, last hour | 1 buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny |
+| PumpSwap pool | 128,120,017.63 BDAY + 0.07363 SOL (at the 19:48 check) |
+| Holders | 53 (was 54, -1) |
 | Total burned | 1,428,259,776.48 BDAY = 71.42% of supply (unchanged since 13:48, no new burn) |
-| Creator balance | 128,963,092.34 BDAY = 6.45% (was 174,284,123.12 = 8.71% at 15:48, -45,321,030.78 — cause not verified) |
+| Creator balance | 128,963,092.34 BDAY = 6.45% (unchanged since 16:48) |
 
 - **RugCheck:** score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 / locked 100%, same 4 concentration/low-liquidity risks.
-- **Notable:** the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, grew from 68,394,405.61 BDAY (3.42%) to 101,972,960.99 BDAY (5.10%) — up 33,578,555.38 BDAY.
-- **No new burn:** total burned unchanged since 13:48 (1,428,259,776.48 BDAY = 71.42%). The creator's balance fell by 45,321,030.78 BDAY to 128,963,092.34 BDAY (6.45%) since the 15:48 check — cause not verified. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
-- **Verificação das 16:48:** saldo do criador caiu 45.321.030,78 BDAY desde as 15:48 (causa não verificada); o maior holder além do criador subiu para 101.972.960,99 BDAY (5,10%); o preço caiu 22,9% e os holders subiram para 54.
+- **Notable:** the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, holds 101,972,960.99 BDAY (5.10%) — unchanged since 16:48.
+- **No new burn:** total burned unchanged since 13:48 (1,428,259,776.48 BDAY = 71.42%). The creator's balance is unchanged at 128,963,092.34 BDAY (6.45%) since the 16:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
+- **Verificação das 19:48:** o preço subiu 26,7% para US$ 0.00000002779; os holders caíram para 53; sem nova queima; saldo do criador inalterado em 128.963.092,34 BDAY (6,45%). Uma única compra de ~20,2M BDAY por ~US$ 0,56 na última hora — valor pequeno em dólares, movimento percentual grande porque a liquidez é minúscula.
 
 ## Why you can trust BDAY
 
