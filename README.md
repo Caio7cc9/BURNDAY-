@@ -9,13 +9,30 @@
 
 > Not financial advice. This is a burn.
 
+## Market snapshot — 09:48, 2026-12-05 (-03:00)
+
+| Field | Value |
+|---|---|
+| Price | US$ 0.00000001965 (was US$ 0.00000001416 at 08:45, +38.8%) |
+| Market cap | US$ 39 (was US$ 28, +39.3%) |
+| Liquidity | US$ 6.48 (was US$ 5.50, +17.8%) |
+| Volume 24h | US$ 42.55 |
+| Transactions, last hour | 2 buys / 1 sell |
+| PumpSwap pool | 150,019,146.74 BDAY + 0.06299 SOL |
+| Holders | 60 (unchanged) |
+| Total burned | 1,388,249,776.48 BDAY = 69.41% of supply (unchanged — no new burn) |
+| Creator balance | 196,259,708.998141 BDAY = 9.81% (unchanged) |
+
+- **RugCheck:** score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 (burned).
+- **Notable:** the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, grew from 45,478,003.53 BDAY (2.27%) to 68,394,405.61 BDAY (3.42%) — bought ~22.9M BDAY.
+
 ## Why you can trust BDAY
 
 - **69.41% of the supply is gone forever** — burned to the Solana incinerator in under 4 hours. Every burn is on-chain: see [docs/burns.md](docs/burns.md).
 - **Mint REVOKED** — nobody can mint more BDAY. Supply is fixed at 2,000,000,000.
 - **Freeze REVOKED** — nobody can freeze any holder's account.
 - **Liquidity locked** — PumpSwap LP tokens burned at graduation; the pool can't be drained by the creator.
-- **Creator holds under 10%** — 196,259,709 BDAY (9.81%) and cutting to 10M max.
+- **Creator holds under 10%** — 196,259,708.998141 BDAY (9.81%) and cutting to 10M max.
 - **Real creator, real account** — in crypto since 2017. X account [@worldcoinbrasil](https://x.com/worldcoinbrasil) from 2024, 1,312 followers, real posts since 2024.
 - **Graduated fast** — the bonding curve sold out in ~2 hours, because the creator bought it out himself. Market cap at graduation was only ~US$ 30: graduation is about the curve selling out, not about money raised. See [docs/token.md](docs/token.md).
 
@@ -25,7 +42,7 @@ The creator burns **10,000 BDAY every day** until his own tokens are finished:
 
 | Step | BDAY | % of supply |
 |---|---|---|
-| Now (2026-12-05) | 196,259,709 | 9.81% |
+| Now (2026-12-05) | 196,259,708.998141 | 9.81% |
 | Target max hold | 10,000,000 | 0.5% |
 | Then 10k/day to zero | 10,000,000 / 10,000 | 1,000 days (~2 years 9 months) |
 
