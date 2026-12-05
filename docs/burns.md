@@ -2,24 +2,24 @@
 
 Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111` (tokens sent there are out of circulation forever; total supply on paper stays 2,000,000,000).
 
-## Total (2026-12-05 16:48 -03:00)
+## Total (2026-12-05 19:48 -03:00)
 
 - **Burned: 1,428,259,776.48 BDAY = 71.42% of total supply**
 - Circulating after burns: ~571,740,223 BDAY
 - **Latest burn: none since the 13:48 check** — total burned unchanged. The 13:48 burn was +40,010,000 BDAY (since the 09:48 check). The creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
-- Creator balance: 128,963,092.34 BDAY = 6.45% (was 174,284,123.12 = 8.71% at the 15:48 check, -45,321,030.78 — cause not verified).
+- Creator balance: 128,963,092.34 BDAY = 6.45% (unchanged since the 16:48 check).
 
-## Latest check — 16:48, 2026-12-05 (-03:00)
+## Latest check — 19:48, 2026-12-05 (-03:00)
 
-- Price: US$ 0.00000002193 (was US$ 0.00000002845 at 15:48, -22.9%)
-- Market cap: US$ 44 (was US$ 57, -22.8%)
-- Liquidity: US$ 6.81 (was US$ 7.79)
-- Volume 24h: US$ 45; volume h1 US$ 1.63; transactions h24: 55 buys / 42 sells; transactions h1: 2 buys / 2 sells
-- PumpSwap pool: 147,307,809.87 BDAY + 0.06423 SOL (at the 16:48 check)
-- Creator balance: 128,963,092.34 BDAY = 6.45% (was 174,284,123.12, -45,321,030.78 — cause not verified)
-- Holders: 54 (was 53, +1)
+- Price: US$ 0.00000002779 (was US$ 0.00000002193 at 16:48, +26.7%)
+- Market cap: US$ 56 (was US$ 44, +27.3%)
+- Liquidity: US$ 7.74 (was US$ 6.81)
+- Volume 24h: US$ 45.58; a single buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny
+- PumpSwap pool: 128,120,017.63 BDAY + 0.07363 SOL (at the 19:48 check)
+- Creator balance: 128,963,092.34 BDAY = 6.45% (unchanged since the 16:48 check)
+- Holders: 53 (was 54, -1)
 - RugCheck: score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 / locked 100%, same 4 concentration/low-liquidity risks
-- Notable: the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, grew from 68,394,405.61 BDAY (3.42%) to 101,972,960.99 BDAY (5.10%) — up 33,578,555.38 BDAY.
+- Notable: the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, holds 101,972,960.99 BDAY (5.10%) — unchanged since 16:48.
 
 ## Timeline
 
@@ -50,9 +50,9 @@ All burns before the 13:48 one happened within ~4 hours of the coin's creation (
 ## Notes
 
 - No new burn since the 13:48 check — total burned unchanged at 1,428,259,776.48 BDAY (71.42%).
-- The price is down 22.9% since the 15:48 check (US$ 0.00000002845 → US$ 0.00000002193).
-- Volume is still tiny (US$ 45 in 24h), and the price can move a lot on small trades.
-- Holders up to 54 (was 53).
+- The price is up 26.7% since the 16:48 check (US$ 0.00000002193 → US$ 0.00000002779), on a single buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny.
+- Volume is still tiny (US$ 45.58 in 24h), and the price can move a lot on small trades.
+- Holders down to 53 (was 54).
 - Only the creator's ~129.0M BDAY is left to burn, and the 10k/day plan is set to eat it.
 - The creator's supply is fixed at 2,000,000,000 BDAY; the incinerator balance of 1,428,259,776.48 BDAY matches the burned total.
-- Verificação das 16:48: saldo do criador caiu 45.321.030,78 BDAY desde as 15:48 (causa não verificada); o maior holder além do criador subiu para 101.972.960,99 BDAY (5,10%).
+- Verificação das 19:48: o preço subiu 26,7% para US$ 0.00000002779; os holders caíram para 53; sem nova queima; saldo do criador inalterado em 128.963.092,34 BDAY (6,45%).
