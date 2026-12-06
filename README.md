@@ -16,8 +16,8 @@
 | Price | US$ 0.00000003176 |
 | Market cap | US$ 64 |
 | Liquidity | US$ 8.36 |
-| Volume 24h | US$ 45.58 |
-| Transactions, last hour | 1 buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny |
+| Volume 24h | US$ 21.30 |
+| Transactions, last hour | 1 sell of ~3,616,701 BDAY for ~US$ 0.11 in the last hour (0 buys / 1 sell) — small in dollars, big in percent because liquidity is tiny |
 | PumpSwap pool | 131,736,718.79 BDAY + 0.07164 SOL (at the 04:48 check) |
 | Holders | 56 (was 57, -1) |
 | Total burned | 1,428,259,776.48 BDAY = 71.42% of supply (unchanged since 13:48, no new burn) |
