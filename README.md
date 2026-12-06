@@ -9,24 +9,24 @@
 
 > Not financial advice. This is a burn.
 
-## Market snapshot — 19:48, 2026-12-05 (-03:00)
+## Market snapshot — 20:48, 2026-12-05 (-03:00)
 
 | Field | Value |
 |---|---|
-| Price | US$ 0.00000002779 (was US$ 0.00000002193 at 16:48, +26.7%) |
-| Market cap | US$ 56 (was US$ 44, +27.3%) |
-| Liquidity | US$ 7.74 (was US$ 6.81) |
+| Price | US$ 0.00000002779 (unchanged since 19:48) |
+| Market cap | US$ 56 (unchanged since 19:48) |
+| Liquidity | US$ 7.74 (unchanged since 19:48) |
 | Volume 24h | US$ 45.58 |
 | Transactions, last hour | 1 buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny |
-| PumpSwap pool | 128,120,017.63 BDAY + 0.07363 SOL (at the 19:48 check) |
-| Holders | 53 (was 54, -1) |
+| PumpSwap pool | 128,120,017.63 BDAY + 0.07363 SOL (at the 20:48 check) |
+| Holders | 57 (was 53, +4) |
 | Total burned | 1,428,259,776.48 BDAY = 71.42% of supply (unchanged since 13:48, no new burn) |
-| Creator balance | 128,963,092.34 BDAY = 6.45% (unchanged since 16:48) |
+| Creator balance | 124,963,092.34 BDAY = 6.25% (down 4,000,000 since 19:48 — distributed 4,000,000 BDAY to four new holders (4 x 1M)) |
 
 - **RugCheck:** score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 / locked 100%, same 4 concentration/low-liquidity risks.
 - **Notable:** the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, holds 101,972,960.99 BDAY (5.10%) — unchanged since 16:48.
-- **No new burn:** total burned unchanged since 13:48 (1,428,259,776.48 BDAY = 71.42%). The creator's balance is unchanged at 128,963,092.34 BDAY (6.45%) since the 16:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
-- **Verificação das 19:48:** o preço subiu 26,7% para US$ 0.00000002779; os holders caíram para 53; sem nova queima; saldo do criador inalterado em 128.963.092,34 BDAY (6,45%). Uma única compra de ~20,2M BDAY por ~US$ 0,56 na última hora — valor pequeno em dólares, movimento percentual grande porque a liquidez é minúscula.
+- **No new burn:** total burned unchanged since 13:48 (1,428,259,776.48 BDAY = 71.42%). The creator's balance is down 4,000,000 BDAY to 124,963,092.34 BDAY (6.25%) since the 19:48 check — distributed 4,000,000 BDAY to four new holders (4 x 1M). The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
+- **Verificação das 20:48:** o preço se manteve em US$ 0.00000002779; os holders subiram para 57 (+4); sem nova queima; saldo do criador caiu 4.000.000 BDAY para 124.963.092,34 BDAY (6,25%) — distributed 4,000,000 BDAY to four new holders (4 x 1M).
 
 ## Why you can trust BDAY
 
@@ -34,7 +34,7 @@
 - **Mint REVOKED** — nobody can mint more BDAY. Supply is fixed at 2,000,000,000.
 - **Freeze REVOKED** — nobody can freeze any holder's account.
 - **Liquidity locked** — PumpSwap LP tokens burned at graduation; the pool can't be drained by the creator.
-- **Creator holds under 10%** — 128,963,092.34 BDAY (6.45%) and cutting to 10M max.
+- **Creator holds under 10%** — 124,963,092.34 BDAY (6.25%) and cutting to 10M max.
 - **Real creator, real account** — in crypto since 2017. X account [@worldcoinbrasil](https://x.com/worldcoinbrasil).
 - **Graduated fast** — the bonding curve sold out in ~2 hours, because the creator bought it out himself.
 
@@ -44,7 +44,7 @@ The creator burns **10,000 BDAY every day** until his own tokens are finished:
 
 | Step | BDAY | % of supply |
 |---|---|---|
-| Now (2026-12-05) | 128,963,092.34 | 6.45% |
+| Now (2026-12-05) | 124,963,092.34 | 6.25% |
 | Target max hold | 10,000,000 | 0.5% |
 | Then 10k/day to zero | 10,000,000 / 10,000 | 1,000 days (~2 years 9 months) |
 
