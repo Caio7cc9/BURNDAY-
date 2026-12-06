@@ -14,7 +14,7 @@ Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111
 - Price: US$ 0.00000003176
 - Market cap: US$ 64
 - Liquidity: US$ 8.36
-- Volume 24h: US$ 45.58; a single buy of ~20.2M BDAY for ~US$ 0.56 in the last hour — small in dollars, big in percent because liquidity is tiny
+- Volume 24h: US$ 21.30; a single sell of ~3,616,701 BDAY for ~US$ 0.11 in the last hour (0 buys / 1 sell) — small in dollars, big in percent because liquidity is tiny
 - PumpSwap pool: 131,736,718.79 BDAY + 0.07164 SOL (at the 04:48 check)
 - Creator balance: 124,963,092.34 BDAY = 6.25% (unchanged since 20:48)
 - Holders: 56 (was 57, -1)
@@ -51,7 +51,7 @@ All burns before the 13:48 one happened within ~4 hours of the coin's creation (
 
 - No new burn since the 13:48 check — total burned unchanged at 1,428,259,776.48 BDAY (71.42%).
 - The price rose to US$ 0.00000003176 (was US$ 0.00000002779 at the 20:48 check).
-- Volume is still tiny (US$ 45.58 in 24h), and the price can move a lot on small trades.
+- Volume is still tiny (US$ 21.30 in 24h), and the price can move a lot on small trades.
 - Holders down to 56 (was 57, -1).
 - Only the creator's ~124,963,092 BDAY is left to burn, and the 10k/day plan is set to eat it.
 - The creator's supply is fixed at 2,000,000,000 BDAY; the incinerator balance of 1,428,259,776.48 BDAY matches the burned total.
