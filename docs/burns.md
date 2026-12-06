@@ -2,24 +2,25 @@
 
 Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111` (tokens sent there are out of circulation forever; total supply on paper stays 2,000,000,000).
 
-## Total (2026-12-06 06:48 -03:00)
+## Total (2026-12-06 07:48 -03:00)
 
 - **Burned: 1,428,269,776.48 BDAY = 71.43% of total supply**
 - Circulating after burns: ~571,730,223.52 BDAY
-- **Latest burn: +10,000 BDAY since the 04:48 check** — total burned rose to 1,428,269,776.48 BDAY (71.43%). The 13:48 burn was +40,010,000 BDAY (since the 09:48 check). The creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
-- Creator balance: 134,144,648.588412 BDAY = 6.71% (up 9,181,556.25 since the 04:48 check; cause not verified).
+- **No new burn this hour: +0 BDAY since the 06:48 check** — total burned is unchanged at 1,428,269,776.48 BDAY (71.43%). The 13:48 burn was +40,010,000 BDAY (since the 09:48 check). The creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is unattributed — the full 40M is not attributed to the creator.
+- Creator balance: 132,144,648.588412 BDAY = 6.61% (down exactly 2,000,000 since the 06:48 check; cause not verified).
 
-## Latest check — 06:48, 2026-12-06 (-03:00)
+## Latest check — 07:48, 2026-12-06 (-03:00)
 
-- Price: US$ 0.00000003391
-- Market cap: US$ 68
-- Liquidity: US$ 8.68
-- Volume 24h: US$ 5.05; US$ 0.31 in the last hour (1 buy / 0 sells)
-- PumpSwap pool: 122,545,162.54 BDAY + 0.07693 SOL (at the 06:48 check)
-- Creator balance: 134,144,648.588412 BDAY = 6.71% (up 9,181,556.25 since the 04:48 check; cause not verified)
-- Holders: 56 (unchanged)
+- Price: US$ 0.00000002969 (DexScreener)
+- Market cap: US$ 59
+- Liquidity: US$ 8.24
+- Volume 24h: US$ 5.35; US$ 0.84 in the last hour (0 buys / 1 sell); 24h: 8 buys / 12 sells
+- PumpSwap pool: 150,996,397.74 BDAY + 0.06282 SOL (at the 07:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`)
+- Creator balance: 132,144,648.588412 BDAY = 6.61% (down exactly 2,000,000 since the 06:48 check; cause not verified)
+- Holders: 59 (up 3 since the 06:48 check)
 - RugCheck: score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 / locked 100%, same 4 concentration/low-liquidity risks
 - Notable: the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, holds 101,972,960.99 BDAY (5.10%) — unchanged since 16:48.
+- Last-hour trade: one sell of ~28,451,235 BDAY for ~US$ 0.84 into the pool in the last hour.
 
 ## Timeline
 
@@ -30,6 +31,7 @@ Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111
 | 03:26 → ~06:50, 2026-12-05 | 262,115,867.60 | 1,388,249,776.48 | 69.41% |
 | 13:48, 2026-12-05 | 40,010,000.00 | 1,428,259,776.48 | 71.42% |
 | 06:48, 2026-12-06 | 10,000.00 | 1,428,269,776.48 | 71.43% |
+| 07:48, 2026-12-06 | 0.00 | 1,428,269,776.48 | 71.43% |
 
 All burns before the 13:48 one happened within ~4 hours of the coin's creation (~02:13). The 13:48 burn was ~10 hours later.
 
@@ -50,10 +52,11 @@ All burns before the 13:48 one happened within ~4 hours of the coin's creation (
 
 ## Notes
 
-- New burn of 10,000 BDAY since the 04:48 check — total burned now 1,428,269,776.48 BDAY (71.43%).
-- The price rose to US$ 0.00000003391 (was US$ 0.00000003176 at the 04:48 check).
-- Volume is still tiny (US$ 5.05 in 24h), and the price can move a lot on small trades.
-- Holders unchanged at 56.
-- Only the creator's ~134,144,648 BDAY is left to burn, and the 10k/day plan is set to eat it.
+- No new burn this hour — total burned is unchanged at 1,428,269,776.48 BDAY (71.43%) since the 06:48 check.
+- The creator's balance fell by exactly 2,000,000 BDAY since the 06:48 check, to 132,144,648.588412 BDAY (6.61%); the cause was not verified — it is not claimed to be a distribution or a sale.
+- The price fell to US$ 0.00000002969 (was US$ 0.00000003391 at the 06:48 check).
+- Volume is still tiny (US$ 5.35 in 24h), and the price can move a lot on small trades.
+- Holders up to 59 (was 56 at the 06:48 check).
+- Only the creator's ~132,144,648 BDAY is left to burn, and the 10k/day plan is set to eat it.
 - The creator's supply is fixed at 2,000,000,000 BDAY; the incinerator balance of 1,428,269,776.48 BDAY matches the burned total.
-- Verificação das 06:48: o preço subiu para US$ 0.00000003391; os holders ficaram em 56 (inalterados); nova queima de 10.000 BDAY; saldo do criador subiu para 134.144.648,588412 BDAY (6,71%) — causa não verificada.
+- Verificação das 07:48: o preço caiu para US$ 0.00000002969; os holders subiram para 59; nenhuma queima nova nesta hora; saldo do criador caiu exatamente 2.000.000 BDAY, para 132.144.648,588412 BDAY (6,61%) — causa não verificada.
