@@ -10,6 +10,7 @@
 > Not financial advice. This is a burn.
 
 ## Market snapshot — 19:48, 2026-12-06 (-03:00)
+
 | Field | Value |
 |---|---|
 | Price | US$ 0.00000001682 (DexScreener) (down 20.6% vs last alerted US$ 0.00000002118) |
@@ -61,4 +62,6 @@ Every day is Burn Day.
 
 ## Proof of humanity
 
-The creator is **World ID verified** — his profile photo matches his World ID, verified in the World App on 2026-12-05. See [docs/worldid.md](docs/worldid.md) and the verification screenshot: [assets/worldid-verificacao.jpg](assets/worldid-verificacao.jpg).
+The creator is **World ID verified** — his profile photo matches his World ID, verified in the World App on 2026-12-05. See [docs/worldid.md](docs/worldid.md) and the verification screenshot:
+
+![World ID verification](assets/worldid-verificacao.jpg)
