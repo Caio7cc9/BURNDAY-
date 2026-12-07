@@ -9,29 +9,31 @@
 
 > Not financial advice. This is a burn.
 
-## Market snapshot — 13:48, 2026-12-07 (-03:00)
+## Market snapshot — 16:48, 2026-12-07 (-03:00)
 
 | Field | Value |
 |---|---|
-| Price | US$ 0.00000001478 (DexScreener) (down 12.1% vs last alerted US$ 0.00000001682) |
-| Market cap | US$ 30 (down 11.8% vs US$ 34 at the 19:48 check) |
-| Liquidity | US$ 5.88 |
-| Volume 24h | US$ 1.25 |
-| Volume 1h | US$ 0.00 |
-| Transactions, last hour | US$ 0.00 traded in the last hour (0 buys / 0 sells) |
-| Transactions, 24h | 2 buys / 5 sells |
-| PumpSwap pool | 195,857,780.086206 BDAY + 0.048599356 WSOL (at the 13:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) |
-| Holders | 64 (down from 67 at the 19:48 check) |
-| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (+20,000 BDAY since the 12:48 check; new burn) |
-| Creator balance | 97,645,946.773528 BDAY = 4.88% (down 20,000.00 since the 12:48 check) |
+| Price | US$ 0.000000008065 (DexScreener) (-45.4% vs last alerted US$ 0.00000001478) |
+| Market cap | US$ 16 |
+| Liquidity | US$ 4.38 |
+| Volume 24h | US$ 2.32 |
+| Volume 1h | US$ 1.06 |
+| Transactions, last hour | US$ 1.06 traded in the last hour (0 buys / 2 sells) |
+| Transactions, 6h | 0 buys / 2 sells |
+| Transactions, 24h | 2 buys / 7 sells |
+| Price change | h1 -45.43%, h6 -45.43%, h24 -69.01% (DexScreener) |
+| PumpSwap pool | 316,465,321.255126 BDAY + 0.030562999 WSOL (at the 16:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) |
+| Holders | 62 (down from 64 at the 13:48 check) |
+| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 13:48 check; no new burn) |
+| Creator balance | 97,645,946.773528 BDAY = 4.88% (unchanged since the 13:48 check) |
 
-- **RugCheck:** score_normalised 60, rugged False, mint/freeze revoked, LP supply 0 / locked 100%, same 4 concentration/low-liquidity risks.
-- **Notable:** the largest holder besides the creator, wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, holds 101,972,960.99 BDAY (5.10%) — unchanged since 16:48.
+- **RugCheck:** score_normalised 61 (was 60), rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), now 5 risks including a new 'High holder correlation' warning and low liquidity $1.82.
+- **Notable:** two former top-10 holders exited: wallet `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT` (101,972,960.99 BDAY, 5.10%) and a holder with 18,634,580.18 BDAY (0.93%) — together 120,607,541.17 BDAY, exactly matching the pool's increase since the 13:48 check.
 - **New in top-10:** wallet `4eFRLbxRev9UXgUQJP735nDvAnrXRcM9vExdxHakkwhg` holds 58,000,000 BDAY (2.90%) — new since 09:48, entered at 12:48.
-- **Last-hour trade:** no trades in the last hour (0 buys / 0 sells); one sell for ~US$ 0.01 in the last 6 hours (0 buys / 1 sell). The PumpSwap pool is unchanged.
-- **New burn:** total burned rose by 20,000 BDAY to 1,428,289,776.48 BDAY = 71.43% since the 12:48 check — the creator's balance fell by exactly 20,000.00 BDAY, matching the burn. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
-- **Price caveat:** RugCheck still shows US$ 0.00000002119 and the pool SOL/BDAY ratio barely moved, so the DexScreener price is not confirmed by an on-chain trade.
-- **Verificação das 13:48:** o preço caiu para US$ 0.00000001478 (DexScreener; RugCheck ainda US$ 0.00000002119); os holders caíram para 64; queima nova de 20.000 BDAY; saldo do criador caiu 20.000 BDAY para 97.645.946,773528 BDAY (4,88%); pool com 195.857.780,086206 BDAY + 0,048599356 WSOL.
+- **Last-hour trade:** 2 sells and 0 buys in the last hour (0 buys / 2 sells); the same in the last 6 hours (0 buys / 2 sells); 2 buys / 7 sells in 24h. The 2 sells in the last hour total only about US$ 1.06 in volume, so the % drop is due to tiny liquidity, not a big-money sell-off.
+- **New burn:** no new burn since the 13:48 check — total burned is unchanged at 1,428,289,776.48 BDAY = 71.43%, and the creator's balance is unchanged at 97,645,946.773528 BDAY = 4.88%. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
+- **Price caveat:** RugCheck's own price field reads US$ 0.00000002119, diverging from DexScreener's US$ 0.000000008065, so the DexScreener price is not confirmed by RugCheck.
+- **Verificação das 16:48:** o preço caiu para US$ 0.000000008065 (DexScreener; RugCheck ainda US$ 0.00000002119) — queda de 45,4% ante US$ 0.00000001478; market cap US$ 16; liquidez US$ 4,38; volume 24h US$ 2,32 e volume 1h US$ 1,06; holders caíram para 62; sem queima nova — total queimado segue 1.428.289.776,48 BDAY (71,43%) e o saldo do criador segue 97.645.946,773528 BDAY (4,88%); pool com 316.465.321,255126 BDAY + 0,030562999 WSOL, alta de 120.607.541,17 BDAY que corresponde exatamente à saída de dois ex-top-10 (101.972.960,99 BDAY e 18.634.580,18 BDAY). As 2 vendas da última hora somam só cerca de US$ 1,06 — a queda em % reflete a liquidez minúscula, não uma venda grande.
 
 ## Why you can trust BDAY
 
@@ -54,7 +56,7 @@
 
 ## Holders
 
-- **Total holders:** 64
+- **Total holders:** 62
 - **Top 10 holders:** [Check the top 10 holders on Solscan](https://solscan.io/token/F8wQ4wS3Qn7Zq6R1tQvP8Yb6G2vC2vB7QqV5jFpump#holders)
 - **Burning:** [Check the burning history on Solscan](https://solscan.io/token/F8wQ4wS3Qn7Zq6R1tQvP8Yb6G2vC2vB7QqV5jFpump)
 
