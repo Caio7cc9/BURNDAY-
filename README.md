@@ -9,28 +9,28 @@
 
 > Not financial advice. This is a burn.
 
-## Market snapshot — 05:48, 2026-12-08 (-03:00)
+## Market snapshot — 07:48, 2026-12-08 (-03:00)
 
 | Field | Value |
 |---|---|
-| Price | US$ 0.000000005313 (DexScreener, -40.4% vs US$ 0.000000008913 at the 01:48 check) |
-| Market cap | US$ 11 |
-| Liquidity | US$ 3.60 |
-| Volume 24h | US$ 2.65 |
-| Transactions, last hour | 0 buys / 1 sell |
-| Transactions, 24h | 3 buys / 6 sells |
-| PumpSwap pool | 414,300,268.028654 BDAY + 0.023628447 WSOL (at the 05:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — up exactly 166,169,390.49566 BDAY vs 248,130,877.532994 BDAY + 0.038656788 WSOL at the 01:48 check |
+| Price | US$ 0.000000006819 (DexScreener, +28.3% vs US$ 0.000000005313 at the 05:48 check) |
+| Market cap | US$ 14 |
+| Liquidity | US$ 3.98 |
+| Volume 24h | US$ 3.07 |
+| Transactions, last hour | 2 buys / 1 sell |
+| Transactions, 24h | 5 buys / 6 sells |
+| PumpSwap pool | 288,148,609.398901 BDAY + 0.033488542 WSOL (at the 07:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — down exactly 126,151,658.629753 BDAY vs 414,300,268.028654 BDAY + 0.023628447 WSOL at the 05:48 check |
 | Holders | 72 (unchanged) |
-| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 01:48 check; no new burn) |
-| Creator balance | 0 BDAY = 0% (down exactly 166,169,390.49566 BDAY from 166,169,390.49566 BDAY = 8.31% at the 01:48 check) |
+| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 05:48 check; no new burn) |
+| Creator balance | 0 BDAY = 0% (unchanged since the 05:48 check) |
 
-- **RugCheck:** score_normalised 60, rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), 4 risks (top-10 holders over 70%, a single holder at 71.43%, low liquidity $1.41, high holder correlation 13)
-- **Notable:** the creator wallet went to 0 BDAY, down exactly 166,169,390.49566 BDAY (8.31%) since the 01:48 check — exactly matching the pool's BDAY increase of 166,169,390.49566 BDAY in the same period.
-- **New in top-10:** wallet `4eFRLbxRev9UXgUQJP735nDvAnrXRcM9vExdxHakkwhg` holds 58,000,000 BDAY (2.90%) — new since 09:48, entered at 12:48.
-- **Last-hour trade:** 0 buys and 1 sell in the last hour (0 buys / 1 sell); 0 buys / 2 sells in 6h; 3 buys / 6 sells in 24h.
-- **New burn:** no new burn since the 01:48 check — total burned is unchanged at 1,428,289,776.48 BDAY = 71.43%. The creator's balance is 0 BDAY = 0%, down exactly 166,169,390.49566 BDAY from 166,169,390.49566 BDAY (8.31%) at the 01:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
-- **Evento relevante das 05:48:** a carteira do criador zerou — caiu exatamente 166.169.390,49566 BDAY (de 166.169.390,49566 BDAY, 8,31%, para 0 BDAY) desde as 01:48, valor que reconcilia exatamente com a entrada de 166.169.390,49566 BDAY no pool (de 248.130.877,532994 para 414.300.268,028654 BDAY); uma venda na última hora, pequena em dólares; sem queima nova; holders seguem 72.
-- **Verificação das 05:48:** o preço é US$ 0.000000005313 (DexScreener, -40,4% vs US$ 0.000000008913); market cap US$ 11; liquidez US$ 3,60; volume 24h US$ 2,65 e volume na última hora US$ 0,88; holders seguem 72; sem queima nova — total queimado segue 1.428.289.776,48 BDAY (71,43%) e o saldo do criador é 0 BDAY (0%); pool com 414.300.268,028654 BDAY + 0,023628447 WSOL, alta de 166.169.390,49566 BDAY desde as 01:48. Na última hora foram 0 compras e 1 venda; em 6h, 0 compras e 2 vendas; em 24h, 3 compras e 6 vendas. RugCheck: score_normalised 60, sem rugged, mint/freeze revogados, LP 0 / travado 100%.
+- **RugCheck:** score_normalised 61, rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), 5 risks
+- **Notable:** new top-3 holder `3LBQx4o5sd6knh8UhmmDnWP6GU4nguCKDjMPHKUszV67` holds 127,621,699.350382 BDAY (6.38%) — new in the top-10 at the 07:48 check. The pool fell by 126,151,658.629753 BDAY in the same hour; the holder's balance exceeds that drop by 1,470,040.72 BDAY, so no cause is attributed for this holder's balance.
+- **New in top-10:** wallet `3LBQx4o5sd6knh8UhmmDnWP6GU4nguCKDjMPHKUszV67` holds 127,621,699.350382 BDAY (6.38%) — new in the top-10, now top-3 at the 07:48 check.
+- **Last-hour trade:** 2 buys and 1 sell in the last hour (2 buys / 1 sell); 5 buys / 6 sells in 24h.
+- **New burn:** no new burn since the 05:48 check — total burned is unchanged at 1,428,289,776.48 BDAY = 71.43%. The creator's balance is 0 BDAY = 0%, unchanged since the 05:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
+- **Evento relevante das 07:48:** novo holder no top-3 — a carteira `3LBQx4o5sd6knh8UhmmDnWP6GU4nguCKDjMPHKUszV67` tem 127.621.699,350382 BDAY (6,38%), nova no top-10; o pool caiu 126.151.658,629753 BDAY na última hora (de 414.300.268,028654 para 288.148.609,398901 BDAY) e o saldo desse holder supera essa saída em 1.470.040,72 BDAY, sem atribuição de causa; sem queima nova; holders seguem 72.
+- **Verificação das 07:48:** o preço é US$ 0.000000006819 (DexScreener, +28,3% vs US$ 0.000000005313); market cap US$ 14; liquidez US$ 3,98; volume 24h US$ 3,07 e volume na última hora US$ 0,61; holders seguem 72; sem queima nova — total queimado segue 1.428.289.776,48 BDAY (71,43%) e o saldo do criador é 0 BDAY (0%); pool com 288.148.609,398901 BDAY + 0,033488542 WSOL, queda de 126.151.658,63 BDAY desde as 05:48. Na última hora foram 2 compras e 1 venda; em 24h, 5 compras e 6 vendas. RugCheck: score_normalised 61, sem rugged, mint/freeze revogados, LP 0 / travado 100%, 5 riscos.
 
 ## Why you can trust BDAY
 
