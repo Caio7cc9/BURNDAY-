@@ -2,25 +2,25 @@
 
 Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111` (tokens sent there are out of circulation forever; total supply on paper stays 2,000,000,000).
 
-## Total (2026-12-07 17:48 -03:00)
+## Total (2026-12-08 01:48 -03:00)
 
 - **Burned: 1,428,289,776.48 BDAY = 71.43% of total supply**
 - Circulating after burns: ~571,710,223.52 BDAY
-- **New burn since the 16:48 check: 0 BDAY** — total burned is unchanged at 1,428,289,776.48 BDAY (71.43%). The 13:48 burn was +40,010,000 BDAY (since the 09:48 check). The creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
-- Creator balance: 166,169,390.49566 BDAY = 8.31% (up 68,523,443.72 BDAY from 97,645,946.773528 BDAY at the 16:48 check; the cause of this change is not verified). The PumpSwap pool fell by 69,334,443.72 BDAY to 247,130,877.53 BDAY + 0.038808404 WSOL.
+- **New burn since the 17:48 check: 0 BDAY** — total burned is unchanged at 1,428,289,776.48 BDAY (71.43%). The 13:48 burn was +40,010,000 BDAY (since the 09:48 check). The creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
+- Creator balance: 166,169,390.49566 BDAY = 8.31% (unchanged). The PumpSwap pool rose by 1,000,000 BDAY to 248,130,877.532994 BDAY + 0.038656788 WSOL.
 
-## Latest check — 17:48, 2026-12-07 (-03:00)
+## Latest check — 01:48, 2026-12-08 (-03:00)
 
-- Price: US$ 0.000000008269 (DexScreener)
-- Market cap: US$ 17
-- Liquidity: US$ 4.35
-- Volume 24h: US$ 2.71; volume 1h: US$ 0.49; last hour: 3 buys / 0 sells; 24h: 4 buys / 7 sells
-- PumpSwap pool: 247,130,877.53 BDAY + 0.038808404 WSOL (at the 17:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — down 69,334,443.72 BDAY vs 316,465,321.255126 BDAY + 0.030562999 WSOL at the 16:48 check
-- Creator balance: 166,169,390.49566 BDAY = 8.31% (up 68,523,443.72 BDAY from 97,645,946.773528 BDAY at the 16:48 check; cause not verified)
-- Holders: 72 (up from 62 at the 16:48 check)
-- RugCheck: score_normalised 61, rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), same 5 risks as at the 16:48 check
-- Evento relevante: o saldo do criador subiu 68.523.443,72 BDAY desde as 16:48 e os holders subiram de 62 para 72 (+10); a causa da variação do saldo do criador não foi verificada.
-- Last-hour trade: 3 buys and 0 sells in the last hour (3 buys / 0 sells); 4 buys / 7 sells in 24h. Volume in the last hour was US$ 0.49.
+- Price: US$ 0.000000008913 (DexScreener, +10.5% vs last alerted US$ 0.000000008065; RugCheck's own price reads US$ 0.000000008268 unchanged, so the DexScreener USD rise tracks its SOL/USD reference, not a BDAY buy)
+- Market cap: US$ 18
+- Liquidity: US$ 4.51
+- Volume 24h: US$ 1.77; last hour: 0 buys / 1 sell; 24h: 3 buys / 5 sells
+- PumpSwap pool: 248,130,877.532994 BDAY + 0.038656788 WSOL (at the 01:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — up exactly 1,000,000 BDAY vs 247,130,877.53 BDAY + 0.038808404 WSOL at the 17:48 check
+- Creator balance: 166,169,390.49566 BDAY = 8.31% (unchanged)
+- Holders: 72 (unchanged)
+- RugCheck: score_normalised 61, rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), same 5 risks as at the 17:48 check
+- Evento relevante: o pool subiu exatamente 1.000.000 BDAY desde as 17:48 — uma pequena venda na última hora; sem queima nova; holders seguem 72 e o saldo do criador segue 166.169.390,49566 BDAY (8,31%). O preço próprio do RugCheck segue US$ 0.000000008268, sem mudança — a alta em US$ no DexScreener acompanha a referência SOL/USD, não uma compra de BDAY.
+- Last-hour trade: 0 buys and 1 sell in the last hour (0 buys / 1 sell); 3 buys / 5 sells in 24h.
 
 ## Timeline
 
@@ -39,6 +39,7 @@ Burns go to the Solana incinerator: `1nc1nerator11111111111111111111111111111111
 | 13:48, 2026-12-07 | 20,000.00 | 1,428,289,776.48 | 71.43% |
 | 16:48, 2026-12-07 | 0.00 | 1,428,289,776.48 | 71.43% |
 | 17:48, 2026-12-07 | 0.00 | 1,428,289,776.48 | 71.43% |
+| 01:48, 2026-12-08 | 0.00 | 1,428,289,776.48 | 71.43% |
 
 All burns before the 13:48 one happened within ~4 hours of the coin's creation (~02:13). The 13:48 burn was ~10 hours later.
 
@@ -76,3 +77,5 @@ All burns before the 13:48 one happened within ~4 hours of the coin's creation (
 - Verificação das 16:48: o preço caiu para US$ 0.000000008065 (DexScreener; RugCheck ainda US$ 0.00000002119); holders caíram para 62; sem queima nova; saldo do criador segue 97.645.946,773528 BDAY (4,88%); pool subiu para 316.465.321,255126 BDAY + 0,030562999 WSOL. As 2 vendas da última hora somam só cerca de US$ 1,06 — a queda em % reflete a liquidez minúscula, não uma venda grande.
 - 2026-12-07 17:48 (-03:00): holders up to 72 from 62 at the 16:48 check; creator balance up to 166,169,390.49566 BDAY (8.31%), up 68,523,443.72 BDAY since the 16:48 check — the cause of this change is not verified; pool down to 247,130,877.53 BDAY + 0.038808404 WSOL, down 69,334,443.72 BDAY; no new burn — total burned unchanged at 1,428,289,776.48 BDAY (71.43%).
 - Verificação das 17:48: o preço é US$ 0.000000008269 (DexScreener); market cap US$ 17; liquidez US$ 4,35; volume 24h US$ 2,71 e volume 1h US$ 0,49; holders subiram para 72 (+10 desde as 16:48); sem queima nova; saldo do criador subiu para 166.169.390,49566 BDAY (8,31%), alta de 68.523.443,72 BDAY cuja causa não foi verificada; pool caiu para 247.130.877,53 BDAY + 0,038808404 WSOL. Na última hora foram 3 compras e 0 vendas; em 24h, 4 compras e 7 vendas.
+- 2026-12-08 01:48 (-03:00): holders unchanged at 72; price US$ 0.000000008913 (DexScreener, +10.5% vs US$ 0.000000008065); market cap US$ 18; liquidity US$ 4.51; volume 24h US$ 1.77; pool at 248,130,877.532994 BDAY + 0.038656788 WSOL, up exactly 1,000,000 BDAY — one small sell in the last hour; no new burn — total burned unchanged at 1,428,289,776.48 BDAY (71.43%).
+- Verificação das 01:48: o preço é US$ 0.000000008913 (DexScreener, +10,5% vs US$ 0.000000008065); market cap US$ 18; liquidez US$ 4,51; volume 24h US$ 1,77; holders seguem 72; sem queima nova; saldo do criador segue 166.169.390,49566 BDAY (8,31%); pool subiu exatamente 1.000.000 BDAY para 248.130.877,532994 BDAY + 0,038656788 WSOL. Na última hora foram 0 compras e 1 venda; em 24h, 3 compras e 5 vendas. O preço próprio do RugCheck segue US$ 0.000000008268, sem mudança — a alta em US$ no DexScreener acompanha a referência SOL/USD, não uma compra de BDAY.
