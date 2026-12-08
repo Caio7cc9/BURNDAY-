@@ -11,19 +11,18 @@
 
 ## Market snapshot — 05:48, 2026-12-08 (-03:00)
 
-|Field|Value|
+| Field | Value |
 |---|---|
-|Price|US$ 0.000000005313 (DexScreener, -40.4% vs US$ 0.000000008913 at the 01:48 check)|
-|Market cap|US$ 11|
-|Liquidity|US$ 3.60|
-|Volume 24h|US$ 2.65|
-|Transactions, last hour|0 buys / 1 sell|
-|Transactions, 24h|3 buys / 6 sells|
-|PumpSwap pool|414,300,268.028654 BDAY + 0.023628447 WSOL (at the 05:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — up exactly 166,169,390.49566 BDAY vs 248,130,877.532994 BDAY + 0.038656788 WSOL at the 01:48 check|
-|Holders|72 (unchanged)|
-|Total burned|1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 01:48 check; no new burn)|
-|Creator balance|0 BDAY = 0% (down exactly 166,169,390.49566 BDAY from 166,169,390.49566 BDAY = 8.31% at the 01:48 check)|
-
+| Price | US$ 0.000000005313 (DexScreener, -40.4% vs US$ 0.000000008913 at the 01:48 check) |
+| Market cap | US$ 11 |
+| Liquidity | US$ 3.60 |
+| Volume 24h | US$ 2.65 |
+| Transactions, last hour | 0 buys / 1 sell |
+| Transactions, 24h | 3 buys / 6 sells |
+| PumpSwap pool | 414,300,268.028654 BDAY + 0.023628447 WSOL (at the 05:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — up exactly 166,169,390.49566 BDAY vs 248,130,877.532994 BDAY + 0.038656788 WSOL at the 01:48 check |
+| Holders | 72 (unchanged) |
+| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 01:48 check; no new burn) |
+| Creator balance | 0 BDAY = 0% (down exactly 166,169,390.49566 BDAY from 166,169,390.49566 BDAY = 8.31% at the 01:48 check) |
 
 - **RugCheck:** score_normalised 60, rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), 4 risks (top-10 holders over 70%, a single holder at 71.43%, low liquidity $1.41, high holder correlation 13)
 - **Notable:** the creator wallet went to 0 BDAY, down exactly 166,169,390.49566 BDAY (8.31%) since the 01:48 check — exactly matching the pool's BDAY increase of 166,169,390.49566 BDAY in the same period.
