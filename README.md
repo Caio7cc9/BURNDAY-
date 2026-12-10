@@ -9,30 +9,29 @@
 
 > Not financial advice. This is a burn.
 
-## Market snapshot — 12:48, 2026-12-08 (-03:00)
+## Market snapshot — 08:48, 2026-12-10 (-03:00)
 
 | Field | Value |
 |---|---|
-| Price | US$ 0.000000005412 (DexScreener, unchanged since the 08:48 check) |
-| Market cap | US$ 11 |
-| Liquidity | US$ 3.57 |
-| Volume 24h | US$ 4.05; h6 US$ 1.60 |
-| Transactions, last hour | 0 buys / 0 sells |
-| Transactions, 6h | 4 buys / 2 sells |
-| Transactions, 24h | 7 buys / 6 sells |
-| Price change | h1 -20.62%; h6 -39.27%; h24 -63.38% |
-| PumpSwap pool | 320,038,970.992815 BDAY + 0.03032545 WSOL (at the 12:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) — unchanged since the 08:48 check |
-| Holders | 73 (down 1 since the 08:48 check) |
-| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 08:48 check; no new burn) |
-| Creator balance | 0 BDAY = 0% (unchanged since the 08:48 check) |
+| Price | US$ 0.000000004240 (DexScreener, -21.7% vs the last published value US$ 0.000000005412) |
+| Market cap | US$ 8 |
+| Liquidity | US$ 3.19 |
+| Volume 24h | US$ 0.37; h1 US$ 0.36 |
+| Transactions, last hour | 0 buys / 1 sell |
+| Transactions, 24h | 0 buys / 4 sells |
+| Price change | -21.7% vs the last published price (US$ 0.000000005412 at the 2026-12-08 12:48 check) |
+| PumpSwap pool | 408,903,151.44777 BDAY + 0.024442007 WSOL (at the 08:48 check; pool `GyvZ4GTot8ioGmQtCLumWd7MS7KdhurBRasxHGhHYTix`) |
+| Holders | 68 (down 5 since the 2026-12-08 12:48 check) |
+| Total burned | 1,428,289,776.48 BDAY = 71.43% of supply (unchanged since the 2026-12-08 12:48 check; no new burn) |
+| Creator balance | 0 BDAY = 0% (unchanged since the 2026-12-08 12:48 check) |
 
-- **RugCheck:** score_normalised 61 (was 60), rugged False, mint/freeze authority revoked/null, LP supply 0 / locked 100% (lpLockedPct 100), 5 risks: top-10 holders over 70%, a single holder at 71.43% (the incinerator = burned tokens), low liquidity $1.78, high ownership over 80%, High holder correlation (11).
-- **Notable:** `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT` holds 86,587,939.150623 BDAY (4.33%) — unchanged since the 08:48 check.
-- **New in top-10:** none at the 12:48 check.
-- **Last-hour trade:** 0 buys and 0 sells in the last hour (0 buys / 0 sells); 4 buys / 2 sells in 6h; 7 buys / 6 sells in 24h.
-- **New burn:** no new burn since the 08:48 check — total burned is unchanged at 1,428,289,776.48 BDAY = 71.43%. The creator's balance is 0 BDAY = 0%, unchanged since the 08:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
-- **Evento relevante das 12:48:** RugCheck score_normalised subiu de 60 para 61, com 5 riscos — novo 'High holder correlation (11)' e liquidez baixa US$ 1,78; holders caíram para 73 (-1); sem queima nova; sem compra ou venda na última hora (0 compras / 0 vendas); `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT` tem 86.587.939,150623 BDAY (4,33%), sem mudança; pool segue 320.038.970,992815 BDAY + 0,03032545 WSOL.
-- **Verificação das 12:48:** o preço é US$ 0.000000005412 (DexScreener), sem mudança desde as 08:48; market cap US$ 11; liquidez US$ 3,57; volume 24h US$ 4,05 e h6 US$ 1,60; holders caíram para 73 (-1); sem queima nova — total queimado segue 1.428.289.776,48 BDAY (71,43%) e o saldo do criador é 0 BDAY (0%); pool com 320.038.970,992815 BDAY + 0,03032545 WSOL, sem mudança desde as 08:48. Na última hora foram 0 compras e 0 vendas; em 6h, 4 compras e 2 vendas; em 24h, 7 compras e 6 vendas. RugCheck: score_normalised 61 (era 60), sem rugged, mint/freeze revogados, LP 0 / travado 100%, 5 riscos.
+- **RugCheck:** score_normalised 60 (was 61), rugged False, mint/freeze authority revoked/null, LP supply 0 (burned/locked).
+- **Notable:** `5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT` — the former largest holder outside the pool — exited completely: it held 86,587,939.150623 BDAY (4.33%) at the 2026-12-08 12:48 check and now holds 0 BDAY. The pool rose by 88,864,180.45 BDAY in the same period, to 408,903,151.44777 BDAY + 0.024442007 WSOL.
+- **New in top-10:** not reported at the 08:48 check.
+- **Last-hour trade:** 0 buys and 1 sell in the last hour (0 buys / 1 sell); 0 buys / 4 sells in 24h; volume h1 US$ 0.36, volume 24h US$ 0.37.
+- **New burn:** no new burn since the 2026-12-08 12:48 check — total burned is unchanged at 1,428,289,776.48 BDAY = 71.43%. The creator's balance is 0 BDAY = 0%, unchanged since the 2026-12-08 12:48 check. The 13:48 burn was +40,010,000 BDAY; the creator's wallet fell by 22,506,253.74 BDAY in that burn, and the remaining ~17.5M BDAY of this burn is **unattributed** — the full 40M is not attributed to the creator.
+- **Evento relevante das 08:48:** o antigo maior holder fora do pool (`5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT`, que tinha 86.587.939,150623 BDAY / 4,33%) saiu por completo e agora tem 0 BDAY; o pool subiu para 408.903.151,44777 BDAY + 0,024442007 WSOL (+88.864.180,45 BDAY desde a verificação de 12:48 de 2026-12-08). A venda na última hora somou só ~US$ 0,36 — o percentual é grande só porque a liquidez é mínima (US$ 3,19). Preço caiu 21,7% para US$ 0.000000004240; market cap US$ 8; holders caíram para 68 (-5); sem queima nova; RugCheck score_normalised 60 (era 61), sem rugged, mint/freeze revogados, LP 0.
+- **Verificação das 08:48:** o preço é US$ 0.000000004240 (DexScreener), queda de 21,7% vs o último valor publicado (US$ 0.000000005412); market cap US$ 8; liquidez US$ 3,19; volume 24h US$ 0,37 e h1 US$ 0,36; holders caíram para 68 (-5); sem queima nova — total queimado segue 1.428.289.776,48 BDAY (71,43%) e o saldo do criador é 0 BDAY (0%); pool com 408.903.151,44777 BDAY + 0,024442007 WSOL. Na última hora foram 0 compras e 1 venda; em 24h, 0 compras e 4 vendas. RugCheck: score_normalised 60 (era 61), sem rugged, mint/freeze revogados, LP 0 (queimado/travado).
 
 ## Why you can trust BDAY
 
@@ -55,7 +54,7 @@
 
 ## Holders
 
-- **Total holders:** 73
+- **Total holders:** 68
 - **Top 10 holders:** [Check the top 10 holders on Solscan](https://solscan.io/token/F8wQ4wS3Qn7Zq6R1tQvP8Yb6G2vC2vB7QqV5jFpump#holders)
 - **Burning:** [Check the burning history on Solscan](https://solscan.io/token/F8wQ4wS3Qn7Zq6R1tQvP8Yb6G2vC2vB7QqV5jFpump)
 
